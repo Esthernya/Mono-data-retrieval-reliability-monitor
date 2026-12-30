@@ -171,23 +171,23 @@ The Power BI dashboard presents the results of the retrieval reliability analysi
 
 **1. Overview**
 
-!\[Overview](dashboard\_screenshots/overview.png)
+![Overview](dashboard_screenshots/overview.png)
 
 
 
 **2. Institution Performance**
 
-!\[Institution Performance](dashboard\_screenshots/institution-performance.png)
+![Institution Performance](dashboard_screenshots/institution-performance.png)
 
 
 
 **3. Incident Analysis**
 
-!\[Incident Analysis](dashboard\_screenshots/incident-analysis.png)
+![Incident Analysis](dashboard_screenshots/incident-analysis.png)
 
 
 
-The interactive Power BI report is available in \[`Mono.pbix`](Mono.pbix). Download the file and open it using Power BI Desktop to explore the report.
+The interactive Power BI report is available in [Mono.pbix](Mono.pbix). Download the file and open it using Power BI Desktop to explore the report.
 
 
 
