@@ -104,7 +104,7 @@ The pipeline follows these stages:
 
 10\. **SQL analysis:** Generates analytical reports using SQL.
 
-11\. **Output verification:** Compares Python
+11\. **Output verification:** Compares Python and SQL analytical outputs to confirm consistency.
 
 **Automation**
 
@@ -158,6 +158,36 @@ The project compares three analytical outputs generated independently through Py
 
 
 All three comparisons passed the final verification test, confirming that the corresponding Python and SQL outputs matched.
+
+**Power BI Dashboard**
+
+
+
+The Power BI dashboard presents the results of the retrieval reliability analysis through three connected report pages:
+
+
+
+**Dashboard screenshots**
+
+**1. Overview**
+
+!\[Overview](dashboard\_screenshots/overview.png)
+
+
+
+**2. Institution Performance**
+
+!\[Institution Performance](dashboard\_screenshots/institution-performance.png)
+
+
+
+**3. Incident Analysis**
+
+!\[Incident Analysis](dashboard\_screenshots/incident-analysis.png)
+
+
+
+The interactive Power BI report is available in \[`Mono.pbix`](Mono.pbix). Download the file and open it using Power BI Desktop to explore the report.
 
 
 
@@ -213,7 +243,7 @@ mono-data-retrieval-reliability-monitor/
 
 
 
-* Python 
+* Python
 * Pandas
 * SQLite
 
