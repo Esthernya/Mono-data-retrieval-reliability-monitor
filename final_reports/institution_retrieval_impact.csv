@@ -1,0 +1,6 @@
+institution_ref,affected_accounts,problem_attempts,high_severity_attempts,medium_severity_attempts,high_severity_pct
+INST001,12,273,143,130,52.38
+INST002,28,646,320,326,49.54
+INST003,20,446,229,217,51.35
+INST004,20,481,276,205,57.38
+INST005,20,460,238,222,51.74

@@ -1,0 +1,6 @@
+institution_ref,affected_accounts,problem_attempts,high_severity_attempts,medium_severity_attempts,high_severity_pct,operational_priority,recommended_action
+INST001,12,273,143,130,52.38,MEDIUM,Continue monitoring retrieval patterns and review recurring incomplete attempts.
+INST002,28,646,320,326,49.54,HIGH,Review high retrieval problem volume. Prioritise affected accounts and coordinate follow-up.
+INST003,20,446,229,217,51.35,MEDIUM,Continue monitoring retrieval patterns and review recurring incomplete attempts.
+INST004,20,481,276,205,57.38,HIGH,Investigate recurring FAILED and UNAVAILABLE retrieval attempts. Review possible causes.
+INST005,20,460,238,222,51.74,MEDIUM,Continue monitoring retrieval patterns and review recurring incomplete attempts.

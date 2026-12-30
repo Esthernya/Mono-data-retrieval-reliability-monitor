@@ -1,0 +1,6 @@
+institution_ref,total_attempts,problem_attempts,accounts,problem_rate_pct,total_alerts,high_alerts,medium_alerts
+INST001,1135,273,12,24.05,58,0,58
+INST002,2539,646,28,25.44,200,17,183
+INST003,1862,446,20,23.95,112,11,101
+INST004,1811,481,20,26.56,140,5,135
+INST005,1888,460,20,24.36,127,6,121

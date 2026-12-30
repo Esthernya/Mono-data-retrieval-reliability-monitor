@@ -1,0 +1,84 @@
+
+INSTITUTION RETRIEVAL SUMMARY
+--------------------------------
+Institution: INST001
+
+Affected Accounts: 12
+
+Problematic Retrieval Attempts: 273
+
+High Severity Share of Problem Attempts: 52.38%
+
+Operational Priority: MEDIUM
+
+Recommended Action:
+Continue monitoring retrieval patterns and review recurring incomplete attempts.
+--------------------------------
+
+
+INSTITUTION RETRIEVAL SUMMARY
+--------------------------------
+Institution: INST002
+
+Affected Accounts: 28
+
+Problematic Retrieval Attempts: 646
+
+High Severity Share of Problem Attempts: 49.54%
+
+Operational Priority: HIGH
+
+Recommended Action:
+Review high retrieval problem volume. Prioritise affected accounts and coordinate follow-up.
+--------------------------------
+
+
+INSTITUTION RETRIEVAL SUMMARY
+--------------------------------
+Institution: INST003
+
+Affected Accounts: 20
+
+Problematic Retrieval Attempts: 446
+
+High Severity Share of Problem Attempts: 51.35%
+
+Operational Priority: MEDIUM
+
+Recommended Action:
+Continue monitoring retrieval patterns and review recurring incomplete attempts.
+--------------------------------
+
+
+INSTITUTION RETRIEVAL SUMMARY
+--------------------------------
+Institution: INST004
+
+Affected Accounts: 20
+
+Problematic Retrieval Attempts: 481
+
+High Severity Share of Problem Attempts: 57.38%
+
+Operational Priority: HIGH
+
+Recommended Action:
+Investigate recurring FAILED and UNAVAILABLE retrieval attempts. Review possible causes.
+--------------------------------
+
+
+INSTITUTION RETRIEVAL SUMMARY
+--------------------------------
+Institution: INST005
+
+Affected Accounts: 20
+
+Problematic Retrieval Attempts: 460
+
+High Severity Share of Problem Attempts: 51.74%
+
+Operational Priority: MEDIUM
+
+Recommended Action:
+Continue monitoring retrieval patterns and review recurring incomplete attempts.
+--------------------------------
